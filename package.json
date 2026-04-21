@@ -1,0 +1,9 @@
+{
+  "name": "skly-marketing",
+  "version": "1.0.0",
+  "description": "首科智慧服务 官方销售宣传网站",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js"
+  }
+}
